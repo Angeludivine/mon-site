@@ -1,0 +1,27 @@
+body{
+    background-color: #0A4D8C; 
+  color: white;
+}
+
+h1{
+  background: linear-gradient(to right, #FFF9C4, #FFD700, #B8860B, #FFD700, #FFF9C4);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+
+}
+
+.poly{
+    color: #FFD700;
+}
+
+.genie{
+    color: #FFD700;
+  text-decoration: underline;
+
+}
+.centres{
+    color: #FFD700; 
+  text-decoration: dashe;
+}
